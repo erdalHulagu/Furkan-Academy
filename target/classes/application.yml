@@ -1,3 +1,11 @@
-spring :
- application :
-  name : FurkanAcademy
+
+spring:
+  application:
+    name: FurkanAcademy
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration  
+
+server:
+  port: 8080
+
