@@ -1,5 +1,5 @@
 
-package com.furkanacademy.identity.user;
+package com.furkanacademy.identity.dto.user;
 
 import java.time.Instant;
 import java.util.UUID;

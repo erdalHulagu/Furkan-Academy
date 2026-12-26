@@ -1,5 +1,5 @@
 
-package com.furkanacademy.identity.user;
+package com.furkanacademy.identity.dto.user;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.Size;
